@@ -1,0 +1,114 @@
+LOCUS       CP000272                1380 bp    DNA     linear   BCT 24-AUG-2017
+DEFINITION  Paraburkholderia xenovorans LB400 chromosome 3, complete sequence.
+ACCESSION   CP000272
+VERSION     CP000272.1
+DBLINK      BioProject: PRJNA254
+            BioSample: SAMN02598451
+KEYWORDS    .
+SOURCE      Paraburkholderia xenovorans LB400
+  ORGANISM  Paraburkholderia xenovorans LB400
+            Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria;
+            Burkholderiales; Burkholderiaceae; Paraburkholderia.
+REFERENCE   1  (bases 1 to 1380)
+  AUTHORS   Chain,P.S., Denef,V.J., Konstantinidis,K.T., Vergez,L.M., Agullo,L.,
+            Reyes,V.L., Hauser,L., Cordova,M., Gomez,L., Gonzalez,M., Land,M.,
+            Lao,V., Larimer,F., LiPuma,J.J., Mahenthiralingam,E., Malfatti,S.A.,
+            Marx,C.J., Parnell,J.J., Ramette,A., Richardson,P., Seeger,M.,
+            Smith,D., Spilker,T., Sul,W.J., Tsoi,T.V., Ulrich,L.E., Zhulin,I.B.
+            and Tiedje,J.M.
+  TITLE     Burkholderia xenovorans LB400 harbors a multi-replicon, 9.73-Mbp
+            genome shaped for versatility
+  JOURNAL   Proc. Natl. Acad. Sci. U.S.A. 103 (42), 15280-15287 (2006)
+   PUBMED   17030797
+REFERENCE   2  (bases 1 to 1380)
+  AUTHORS   Copeland,A., Lucas,S., Lapidus,A., Barry,K., Detter,J.C., Glavina
+            del Rio,T., Hammon,N., Israni,S., Pitluck,S., Chain,P., Malfatti,S.,
+            Shin,M., Vergez,L., Schmutz,J., Larimer,F., Land,M., Kyrpides,N.,
+            Lykidis,A. and Richardson,P.
+  CONSRTM   US DOE Joint Genome Institute
+  TITLE     Complete sequence of Chromosome 3 of Burkholderia xenovorans LB400
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 1380)
+  AUTHORS   Copeland,A., Lucas,S., Lapidus,A., Barry,K., Detter,J.C., Glavina
+            del Rio,T., Hammon,N., Israni,S., Pitluck,S., Chain,P., Malfatti,S.,
+            Shin,M., Vergez,L., Schmutz,J., Larimer,F., Land,M., Kyrpides,N.,
+            Lykidis,A. and Richardson,P.
+  CONSRTM   US DOE Joint Genome Institute
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-MAR-2006) US DOE Joint Genome Institute, 2800 Mitchell
+            Drive B100, Walnut Creek, CA 94598-1698, USA
+COMMENT     URL -- http://www.jgi.doe.gov
+            JGI Project ID: 2351477
+            Source DNA and bacteria available from Jim Tiedje
+            (tiedjej@pilot.msu.edu)
+            Contacts: Jim Tiedje (tiedjej@pilot.msu.edu)
+            Paul Richardson (microbes@cuba.jgi-psf.org)
+            Quality assurance done by JGI-Stanford
+            Annotation done by JGI-ORNL and JGI-PGF
+            Finishing done by JGI-LLNL
+            Finished microbial genomes have been curated to close all gaps with
+            greater than 98% coverage of at least two independent clones. Each
+            base pair has a minimum q (quality) value of 30 and the total error
+            rate is less than one per 50000.
+            The JGI and collaborators endorse the principles for the
+            distribution and use of large scale sequencing data adopted by the
+            larger genome sequencing community and urge users of this data to
+            follow them. it is our intention to publish the work of this
+            project in a timely fashion and we welcome collaborative
+            interaction on the project and analysis.
+            (http://www.genome.gov/page.cfm?pageID=10506376).
+FEATURES             Location/Qualifiers
+     source          1..1380
+                     /organism="Paraburkholderia xenovorans LB400"
+                     /mol_type="genomic DNA"
+                     /strain="LB400"
+                     /type_material="type strain of Burkholderia xenovorans"
+                     /db_xref="taxon:266265"
+                     /chromosome="3"
+     gene            1..1380
+                     /gene="bphA1"
+                     /locus_tag="Bxe_C1197"
+     CDS             1..1380
+                     /gene="bphA1"
+                     /locus_tag="Bxe_C1197"
+                     /EC_number="1.14.12.18"
+                     /note="biphenyl pathway; Citation: J. Bacteriol. 174 (9),
+                     2903-2912 (1992)"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="Biphenyl 2,3-dioxygenase alpha subunit (BphA1)"
+                     /protein_id="ABE37059.1"
+                     /translation="MSSAIKEVQGAPVKWVTNWTPEAIRGLVDQEKGLLDPRIYADQSL
+                     YELELERVFGRSWLLLGHESHVPETGDFLATYMGEDPVVMVRQKDKSIKVFLNQCRHRG
+                     MRICRSDAGNAKAFTCSYHGWAYDIAGKLVNVPFEKEAFCDKKEGDCGFDKAEWGPLQA
+                     RVATYKGLVFANWDVQAPDLETYLGDARPYMDVMLDRTPAGTVAIGGMQKWVIPCNWKF
+                     AAEQFCSDMYHAGTTTHLSGILAGIPPEMDLSQAQIPTKGNQFRAAWGGHGSGWYVDEP
+                     GSLLAVMGPKVTQYWTEGPAAELAEQRLGHTGMPVRRMVGQHMTIFPTCSFLPTFNNIR
+                     IWHPRGPNEIEVWAFTLVDADAPAEIKEEYRRHNIRNFSAGGVFEQDDGENWVEIQKGL
+                     RGYKAKSQPLNAQMGLGRSQTGHPDFPGNVGYVYAEEAARGMYHHWMRMMSEPSWATLK
+                     P"
+ORIGIN
+        1 atgagttcag caatcaaaga agtgcaggga gcccctgtga agtgggttac caattggacg
+       61 ccggaggcga tccgggggtt ggtcgatcag gaaaaagggc tgcttgatcc acgcatctac
+      121 gccgatcaga gtctttatga gctggagctt gagcgggttt ttggtcgctc ttggctgtta
+      181 cttgggcacg agagtcatgt gcctgaaacc ggggacttcc tggccactta catgggcgaa
+      241 gatccggtgg ttatggtgcg acagaaagac aagagcatca aggtgttcct gaaccagtgc
+      301 cggcaccgcg gcatgcgtat ctgccgctcg gacgccggca acgccaaggc tttcacctgc
+      361 agctatcacg gctgggccta cgacatcgcc ggcaagctgg tgaacgtgcc gttcgagaag
+      421 gaagcctttt gcgacaagaa agaaggcgac tgcggctttg acaaggccga atggggcccg
+      481 ctccaggcac gcgtggcaac ctacaagggc ctggtctttg ccaactggga tgtgcaggcg
+      541 ccagacctgg agacctacct cggtgacgcc cgcccctata tggacgtcat gctggatcgc
+      601 acgccggccg ggactgtggc catcggcggc atgcagaagt gggtgattcc gtgcaactgg
+      661 aagtttgccg ccgagcagtt ctgcagtgac atgtaccacg ccggcaccac gacgcacctg
+      721 tccggcatcc tggcgggcat tccgccggaa atggacctct cccaggcgca gatacccacc
+      781 aagggcaatc agttccgggc cgcttggggc gggcacggct cgggctggta tgtcgacgag
+      841 ccgggctcac tcctggcggt gatgggcccc aaggtcaccc agtactggac cgagggtccg
+      901 gctgccgagc ttgcggaaca gcgcctgggg cacaccggca tgccggttcg acgcatggtc
+      961 ggccagcaca tgacgatctt cccgacctgt tcattcctgc ccaccttcaa caacatccgg
+     1021 atctggcacc cgcgtggtcc caatgaaatc gaggtgtggg ccttcaccct ggtcgatgcc
+     1081 gacgccccgg cggagatcaa ggaagaatat cgccggcaca acatccgcaa cttctccgca
+     1141 ggcggcgtgt ttgagcagga cgatggcgag aactgggtgg agatccagaa ggggctacgt
+     1201 gggtacaagg ccaagagcca gccgctcaat gcccagatgg gcctgggtcg gtcgcagacc
+     1261 ggtcaccctg attttcctgg caacgtcggc tacgtctacg ccgaagaagc ggcgcggggt
+     1321 atgtatcacc actggatgcg catgatgtcc gagcccagct gggccacgct caagccctga
+//
